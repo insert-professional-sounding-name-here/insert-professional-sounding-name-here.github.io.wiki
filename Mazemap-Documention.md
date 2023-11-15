@@ -1,0 +1,1 @@
+https://api.mazemap.com/js/v2.0.106/docs/#ex-basic-map
